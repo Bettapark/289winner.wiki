@@ -1,3 +1,3 @@
 ![](https://i.pinimg.com/564x/17/53/0d/17530decb68df3a4e6c880c65ed78ddd.jpg)
 <p class="has-text-align-center has-luminous-vivid-amber-color has-black-background-color has-text-color has-background has-x-large-font-size"><strong><a href="https://m.289winner.com/" target="_blank" rel="noreferrer noopener">289winner</a></strong> คือ <strong>เว็บพนันออนไลน์</strong>ที่มีใบเซอร์และมีมาตรฐานรับรองระบบปฏิบัติการการทำงาน จากอเมริกาเราไม่เคยหยุดพัฒนาคุณภาพเพื่อให้ลูกค้าและสมาชิกที่รักทุกท่านได้รับการบริการและได้รับความสนุกตื่นเต้นจากเว็บของเรา ทีมงาน<a href="https://m.289winner.com/" target="_blank" rel="noreferrer noopener">289winner</a>ขอขอบพระคุณทุกท่านที่ใช้บริการของเราและมั่นใจในองกรณ์ของเรา</p>
-![](https://i.pinimg.com/564x/57/3c/de/573cdef9a3d432e4883928cabe2677e7.jpg)
+![289winnerbordline(จบ)](https://user-images.githubusercontent.com/112974396/190142008-8908ddaa-e176-49ad-965f-ebe0a9e69bd3.png)
